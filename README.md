@@ -44,10 +44,7 @@ I enjoy building practical software applications, exploring Python development, 
 
 🔗 [GitHub Repository](https://github.com/sonali-godase/Inventory_Management_System_Java)
 
-### 4. Student Management System
-- Developed a student management project to organize and manage student information.
 
-🔗 [GitHub Repository](https://github.com/sonali-godase/Student-Management-System)
 
 ### 5. Restaurant Management System
 - Developed a restaurant management application using Java, Java Swing, and JDBC.
