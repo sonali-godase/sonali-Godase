@@ -9,26 +9,50 @@ I enjoy building practical software applications, exploring Python development, 
 ## 💫 About Me
 
 - 👩‍💻 Interested in Python Development, Backend Development, and AI/ML.
-- 🔭 Working on **SmartStock – Inventory & Order Management System**.
-- 🌱 Learning Python development, backend technologies, and software engineering.
-- 🤖 Experienced in working with computer vision and machine learning projects.
+- 🔭 Working on software development and backend projects.
+- 🌱 Learning advanced Python, backend technologies, and software engineering.
+- 🤖 Interested in computer vision and machine learning applications.
 - 🏆 National-level ADCET Hackathon finalist.
 - 🎓 Computer Science Engineering – Rajarambapu Institute of Technology.
-- 📫 Reach me at: **sonaligodase44@gmail.com**
+- 📫 Reach me at **sonaligodase44@gmail.com**
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| **AI-Based Mallakhamb Pose Detection** | Identifies 19 standard Mallakhamb poses using computer vision and machine learning. Achieved 98.43% Macro F1-score using Random Forest. | Python, OpenCV, MediaPipe, Scikit-learn |
-| **Aashram & Trust Management System** | Full-stack application for managing donations, events, documents, announcements, and role-based access. | React, Node.js, Express.js, MongoDB |
-| **SmartStock – Inventory Management** | Backend application providing REST APIs for product management and CRUD operations. | Java, Spring Boot, MySQL, Spring Data JPA |
-| **ATM Management System** | Banking application developed during Advanced Python internship with CRUD operations for banking transactions. | Python |
+### 1. AI-Based Mallakhamb Pose Detection and Feedback System
+- Developed a computer vision-based system to identify 19 standard Mallakhamb poses.
+- Used MediaPipe 3D landmarks and machine learning classifiers.
+- Achieved **98.43% Macro F1-score** using Random Forest.
+- Selected as a finalist in a national-level hackathon.
 
-🔗 [Mallakhamb Project](https://github.com/sonali-godase/Mallakhamb-Pose-Detection)  
-🔗 [Aashram Project](https://github.com/sonali-godase/Trust_manegement)
+🔗 [GitHub Repository](https://github.com/sonali-godase/Mallakhamb-Pose-Detection)
+
+### 2. Aashram & Trust Management System
+- Developed a full-stack application for managing trust activities, donations, receipts, documents, events, and announcements.
+- Implemented authentication and role-based access for different users.
+- Worked on backend APIs and database operations.
+
+🌐 **Live Website:** [Visit Aashram & Trust Management System](https://trust-management-taupe.vercel.app/)
+
+💻 **GitHub Repository:** [View Source Code](https://github.com/sonali-godase/Trust_manegement)
+
+### 3. SmartStock – Inventory Management System
+- Developed a backend application for product management.
+- Implemented REST APIs for Create, Read, Update, and Delete operations.
+- Integrated MySQL using Spring Data JPA.
+
+🔗 [GitHub Repository](https://github.com/sonali-godase/Inventory_Management_System_Java)
+
+### 4. Student Management System
+- Developed a student management project to organize and manage student information.
+
+🔗 [GitHub Repository](https://github.com/sonali-godase/Student-Management-System)
+
+### 5. Restaurant Management System
+- Developed a restaurant management application using Java, Java Swing, and JDBC.
+
+🔗 [GitHub Repository](https://github.com/sonali-godase/Restaurant_management_system)
 
 ---
 
